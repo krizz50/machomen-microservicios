@@ -1,0 +1,30 @@
+# ===== Compilados Maven (NUNCA subir) =====
+target/
+*/target/
+**/target/
+*.class
+*.jar
+*.war
+
+# ===== Secretos / credenciales =====
+# El application.yml real tiene credenciales; usa application.yml.example en su lugar
+application-secret.yml
+*-secret.yml
+.env
+
+# ===== IDE =====
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+.sts4-cache/
+
+# ===== Sistema operativo =====
+.DS_Store
+Thumbs.db
+
+# ===== Logs =====
+*.log
+logs/
